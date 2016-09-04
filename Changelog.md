@@ -4,6 +4,14 @@
 
 ---
 
+### [ShareUP 1.1](https://github.com/JatengWebHost/ShareUP/releases/tag/v1.1) - 2016-09-04
+
+* Added reflection nuget package
+* Updated nuget package
+* Edited 12 Language
+
+---
+
 ### [ShareUP 1.0](https://github.com/JatengWebHost/ShareUP/releases/tag/v1.0) - 2016-09-03
 
 * New Release
