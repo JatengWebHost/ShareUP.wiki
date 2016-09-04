@@ -11,4 +11,4 @@
 * [[Translation]]
 * [ShareUP command line arguments](Command line arguments)
 * [FFmpeg options window](FFmpeg options)
-* [Custom Uploader examples](https://github.com/ShareX/CustomUploaders)
+* [Custom Uploader examples](https://github.com/JatengWebHost/Custom-uploaders)
