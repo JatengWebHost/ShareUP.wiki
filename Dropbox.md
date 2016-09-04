@@ -26,7 +26,7 @@ In your default browser Dropbox authentication page will open, press `Bolehkan` 
 
 ### Complete Dropbox authentication
 
-After you see the code page in Dropbox web site, copy this code, go back to ShareX configuration window, paste code to `Verification code` field and press `2. Complete authorization` button.
+After you see the code page in Dropbox web site, copy this code, go back to ShareUP configuration window, paste code to `Verification code` field and press `2. Complete authorization` button.
 
 ![](http://i.imgur.com/DF7GQKJ.png)
 
