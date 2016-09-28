@@ -4,6 +4,19 @@
 
 ---
 
+### [ShareUP 1.2](https://github.com/JatengWebHost/ShareUP/releases/tag/v1.2) - 2016-09-28
+
+* Changed all assembly
+* Get version from AssemblyInfo.cs and set environment variable
+* Changed broken link
+* Fix content path
+* Fix yml string
+* Move task settings button top of application settings
+* Update region capture tips
+* Added wampi.ru
+
+---
+
 ### [ShareUP 1.1](https://github.com/JatengWebHost/ShareUP/releases/tag/v1.1) - 2016-09-04
 
 * Added reflection nuget package
